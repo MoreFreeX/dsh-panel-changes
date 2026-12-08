@@ -4,6 +4,8 @@ English | [简体中文](README.zh.md)
 
 Two right-sidebar panels for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that answer one question — **what did this session actually produce?** — without making you read a code diff.
 
+![The right Sidebar's add menu, with Session artifacts and File changes at the top](docs/panel-menu.png)
+
 ## Why
 
 DSH's right sidebar ships a workspace file tree. That is enough when a workspace holds one project with a few dozen files. It stops being enough when several sessions share one workspace, or when a folder accumulates a hundred generated images: finding "the file I just made" turns into scrolling and guessing.
@@ -12,10 +14,19 @@ Code-review plugins are the other common answer, but they are built for reviewin
 
 ## What you get
 
-Two tabs in the right sidebar:
+Two tabs in the right sidebar, both opened from the `+` menu shown above.
 
-- **File changes** — only the **latest turn that changed files**, with the turn number and time. If this turn touched one image out of ten, you see that one image.
-- **Session artifacts** — **everything this session has produced**, deduplicated by path, newest first.
+### Session artifacts
+
+![The Session artifacts tab listing a file this session produced, with a 新 badge](docs/session-artifacts.png)
+
+**Everything this session has produced**, deduplicated by path, newest first. Sessions that share one workspace never see each other's files.
+
+### File changes
+
+![The File changes tab showing the latest turn, its time, and the file it touched](docs/file-changes.png)
+
+Only the **latest turn that changed files**, with the turn number and time. If this turn touched one image out of ten, you see that one image.
 
 Both are drawn with DSH's own `sidebar.files.tree` factory, the same component behind the built-in **Files** tab. Row height, file-type icons, indentation, hover behaviour, and directory expansion are therefore identical, not imitated. The only addition is a small badge at the end of each row:
 
