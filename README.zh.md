@@ -1,3 +1,5 @@
+[English](README.md) | 简体中文
+
 # dsh-panel-changes
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 右侧栏加两个面板，回答一个问题：**这次会话到底产出了什么？** 而不是让你去读一堆代码 diff。

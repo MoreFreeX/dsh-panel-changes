@@ -1,3 +1,5 @@
+English | [简体中文](README.zh.md)
+
 # dsh-panel-changes
 
 Two right-sidebar panels for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that answer one question — **what did this session actually produce?** — without making you read a code diff.
