@@ -1,5 +1,5 @@
 /**
- * dsh-artifact-changes — client half.
+ * dsh-panel-changes — client half.
  *
  * Adds two tabs to the right Sidebar, both drawn with DSH's own
  * `sidebar.files.tree` component so their rows, icons, indentation and hover
@@ -12,15 +12,15 @@
  */
 
 window.__ModuleLoader__.load({
-  id: 'dsh-artifact-changes',
+  id: 'dsh-panel-changes',
   factory(require) {
     const React = require('react')
     const h = React.createElement
     const { useState, useEffect, useMemo, useRef } = React
 
-    const CHANGES_ID = 'dsh-artifact-changes'
+    const CHANGES_ID = 'dsh-panel-changes'
     const CHANGES_KIND = 'artifact-changes'
-    const ARTIFACTS_ID = 'dsh-artifact-changes/artifacts'
+    const ARTIFACTS_ID = 'dsh-panel-changes/artifacts'
     const ARTIFACTS_KIND = 'session-artifacts'
 
     const API = '/artifact-changes/api'

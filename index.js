@@ -1,5 +1,5 @@
 /**
- * dsh-artifact-changes — host half.
+ * dsh-panel-changes — host half.
  *
  * Records what each turn of a session changed, using a filesystem snapshot
  * taken when the turn starts and another when it ends. Unlike a git baseline
@@ -42,7 +42,7 @@ const MAX_ARTIFACTS = 2000
  * working after the plugin is disabled and enabled again.
  */
 function processToken() {
-  const key = Symbol.for('dsh-artifact-changes/token')
+  const key = Symbol.for('dsh-panel-changes/token')
   globalThis[key] ??= randomBytes(24).toString('hex')
   return globalThis[key]
 }

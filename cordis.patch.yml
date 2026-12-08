@@ -1,4 +1,4 @@
 - insert:
     - id: artifact-changes
-      name: 'dsh-artifact-changes'
+      name: 'dsh-panel-changes'
       config: {}
