@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "File changes / Session artifacts",
+    "description": "Two right-sidebar tabs. File changes lists only the files the latest turn actually changed; Session artifacts lists everything this session produced, without other sessions that share the workspace. Both use DSH's native file tree, and a click opens the native preview, so images show as images."
+  }
+}

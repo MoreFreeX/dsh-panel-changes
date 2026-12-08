@@ -1,0 +1,49 @@
+{
+  "name": "dsh-artifact-changes",
+  "version": "0.2.3",
+  "description": "Two DeepSeek Harness right-sidebar panels: what the latest turn changed, and everything this session produced — opened in the native preview, so images show as images.",
+  "type": "module",
+  "license": "MIT",
+  "author": "MoreFreeX",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MoreFreeX/dsh-panel-changes.git"
+  },
+  "homepage": "https://github.com/MoreFreeX/dsh-panel-changes#readme",
+  "bugs": {
+    "url": "https://github.com/MoreFreeX/dsh-panel-changes/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "sidebar",
+    "artifacts",
+    "file-changes"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar-right"]
+    }
+  }
+}

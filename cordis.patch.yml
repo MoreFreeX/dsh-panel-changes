@@ -1,0 +1,4 @@
+- insert:
+    - id: artifact-changes
+      name: 'dsh-artifact-changes'
+      config: {}
