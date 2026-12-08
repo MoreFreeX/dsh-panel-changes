@@ -4,7 +4,7 @@ English | [简体中文](README.zh.md)
 
 Two right-sidebar panels for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) that answer one question — **what did this session actually produce?** — without making you read a code diff.
 
-![The right Sidebar's add menu, with Session artifacts and File changes at the top](docs/panel-menu.png)
+![The right Sidebar's add menu, with Session artifacts and File changes at the top](docs/panel-menu-full.png)
 
 ## Why
 
@@ -18,13 +18,13 @@ Two tabs in the right sidebar, both opened from the `+` menu shown above.
 
 ### Session artifacts
 
-![The Session artifacts tab listing a file this session produced, with a 新 badge](docs/session-artifacts.png)
+![The Session artifacts tab listing a file this session produced, with a 新 badge](docs/session-artifacts-full.png)
 
 **Everything this session has produced**, deduplicated by path, newest first. Sessions that share one workspace never see each other's files.
 
 ### File changes
 
-![The File changes tab showing the latest turn, its time, and the file it touched](docs/file-changes.png)
+![The File changes tab showing the latest turn, its time, and the file it touched](docs/file-changes-full.png)
 
 Only the **latest turn that changed files**, with the turn number and time. If this turn touched one image out of ten, you see that one image.
 
